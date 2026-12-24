@@ -3,6 +3,7 @@
 A curated list of python programming language blogs
 
 - [Contribute](CONTRIBUTIONS.md)
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual Python & AI engineering blog covering LLM fine-tuning pitfalls, single-GPU JSON benchmarks, and open-source developer tools (RSS: `https://blog.lynxflow.co/en/index.xml`).
 
 ### [Companies/Organization](#companies-1)
 |     |     |     |     |     |     |     |     |     |
